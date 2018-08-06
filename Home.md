@@ -4,6 +4,6 @@
 
 * Getting Started <Link TBD>
 
-* Using the base data sources <Link TBD>
+* Using the base data providers <Link TBD>
 
-* Using the extended data sources <Link TBD>
+* Using the extended data providers <Link TBD>
