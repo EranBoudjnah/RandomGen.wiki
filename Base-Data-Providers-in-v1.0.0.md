@@ -21,8 +21,10 @@ RandomGen<Rand ObjectClass> randomGen = new RandomGen.Builder(RandomGen.Instance
 ```
 > randomGen.generate();
 ObjectClass(type -> EnumType.ENUM_VALUE_1)
+
 > randomGen.generate();
 ObjectClass(type -> EnumType.ENUM_VALUE_3)
+
 > randomGen.generate();
 ObjectClass(type -> EnumType.ENUM_VALUE_2)
 ```
