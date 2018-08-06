@@ -1,0 +1,110 @@
+_RandomGen_ comes with some Data Providers baked in. Below is a comprehensive list.
+
+## Data Providers
+
+`returning(List<ANY_VALUE>)`
+
+Returns a random value out of the provided list. `ANY_VALUE` can be a value of any type.
+
+***
+
+`returning(ENUM_TYPE)`
+
+***
+
+`returning(DATA_PROVIDER)`
+
+***
+
+`returning(DATA_PROVIDER, INSTANCES_COUNT)`
+
+***
+
+`returning(DATA_PROVIDER, MIN_INSTANCES_COUNT, MAX_INSTANCES_COUNT)`
+
+***
+
+`returningBoolean()`
+
+***
+
+`returningByte()`
+
+***
+
+`returningByte()`
+
+***
+
+`returningBytes(SIZE)`
+
+***
+
+`returningBytes(MIN_SIZE, MAX_SIZE)`
+
+***
+
+`returningDouble()`
+
+***
+
+`returningExplicitly(ANY_VALUE)`
+
+Returns the same value every time. `ANY_VALUE` can be a value of any type.
+
+***
+
+`returningFloat()`
+
+***
+
+`returningInteger()`
+
+***
+
+`returningLong()`
+
+***
+
+`returning(MIN_DOUBLE, MAX_DOUBLE)`
+
+***
+
+`returning(MIN_FLOAT, MAX_FLOAT)`
+
+***
+
+`returning(MIN_INT, MAX_INT)`
+
+***
+
+`returning(MIN_LONG, MAX_LONG)`
+
+***
+
+`returningSequentialInteger()`
+
+***
+
+`returningUuid()`
+
+***
+
+`returningRGB(WITH_ALPHA)`
+
+***
+
+`returningLoremIpsum()`
+
+***
+
+`returningLoremIpsum(LENGTH)`
+
+***
+
+`returningLoremIpsum(MIN_LENGTH, MAX_LENGTH)`
+
+***
+
+`returningLoremIpsum(MIN_LENGTH, MAX_LENGTH, PARAGRAPH_DELIMITER)`
+
