@@ -2,6 +2,8 @@
 
 # Quick navigation
 
-* Using RandomGen <Link TBD>
+* Getting Started <Link TBD>
 
-* Using the provided data sources <Link TBD>
+* Using the base data sources <Link TBD>
+
+* Using the extended data sources <Link TBD>
