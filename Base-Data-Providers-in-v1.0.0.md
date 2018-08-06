@@ -8,35 +8,43 @@ Returns a valid enum value at random. `ENUM_VALUE` can be any of the values of t
 
 ### Example
 ```java
-
-RandomGen<ObjectClass> randomGen = new RandomGen.Builder(RandomGen.InstanceProvider { ObjectClass() })
-	.withField("type")
-	.returning(EnumType.ENUM_VALUE_1)
+RandomGen<Transformer> randomGen = new RandomGen.Builder<>(new RandomGen.InstanceProvider<Transformer>() {
+	@Override
+	public Transformer provideInstance() {
+		return new Transformer();
+	}
+})
+	.withField("alignment")
+	.returning(EnumType.AUTOBOT)
 	.build();
 ```
 
 Usage:
 ```
 > randomGen.generate();
-ObjectClass { type: EnumType.ENUM_VALUE_1 }
+Transformer { alignment: EnumType.AUTOBOT }
 
 > randomGen.generate();
-ObjectClass { type: EnumType.ENUM_VALUE_3 }
+Transformer { alignment: EnumType.UNKNOWN }
 
 > randomGen.generate();
-ObjectClass { type: EnumType.ENUM_VALUE_2 }
+Transformer { alignment: EnumType.DECEPTICON }
 ```
 
 ***
 
 **`.returning(List<ANY_VALUE>)`**
 
-Returns a random value out of the provided list. `ANY_VALUE` can be a value of any type.
+Returns a random value out of the provided list of values. `ANY_VALUE` can be of any type.
 
 ### Example
 ```java
-
-RandomGen<ObjectClass> randomGen = new RandomGen.Builder(RandomGen.InstanceProvider { ObjectClass() })
+RandomGen<Locator> randomGen = new RandomGen.Builder<>(new RandomGen.InstanceProvider<Locator>() {
+	@Override
+	public Locator provideInstance() {
+		return new Locator();
+	}
+})
 	.withField("location")
 	.returning(Arrays.asList("Home", "Away", "Unknown"))
 	.build();
@@ -45,18 +53,55 @@ RandomGen<ObjectClass> randomGen = new RandomGen.Builder(RandomGen.InstanceProvi
 Usage:
 ```
 > randomGen.generate();
-ObjectClass { location: "Unknown" }
+Locator { location: "Unknown" }
 
 > randomGen.generate();
-ObjectClass { location: "Home" }
+Locator { location: "Home" }
 
 > randomGen.generate();
-ObjectClass { location: "Away" }
+Locator { location: "Away" }
 ```
 
 ***
 
 **`.returning(DATA_PROVIDER)`**
+
+Uses the provided `DATA_PROVIDER` to generate custom values. Use this method when you want to create complex data structures, such as new instances of any classes.
+
+### Example
+```java
+RandomGen<Employee> employeeRandomGen = new RandomGen.Builder<>(new RandomGen.InstanceProvider<Employee>() {
+	@Override
+	public ObjectClass provideInstance() {
+		return new Employee();
+	}
+})
+	.withField("name")
+	.returning(Arrays.asList("James", "Michael", "David"))
+	.build();
+
+RandomGen<Job> jobRandomGen = new RandomGen.Builder<>(new RandomGen.InstanceProvider<Job>() {
+	@Override
+	public ObjectClass provideInstance() {
+		return new Job();
+	}
+})
+	.withField("employee")
+	.returning(employeeRandomGen)
+	.build();
+```
+
+Usage:
+```
+> jobRandomGen.generate();
+Job { employee: { name: "James" } }
+
+> jobRandomGen.generate();
+Job { employee: { name: "David" } }
+
+> jobRandomGen.generate();
+Job { employee: { name: "Michael" } }
+```
 
 ***
 
