@@ -2,11 +2,11 @@ _RandomGen_ comes with some Data Providers baked in. Below is a comprehensive li
 
 ## Data Providers
 
-***
+```
+returning(ENUM_VALUE)
+```
 
-```
-returning(ENUM_TYPE)
-```
+Returns a valid enum value at random. `ENUM_VALUE` can be any of the values of the desired enum to be used. The actual value chosen does not matter and will not affect the returned values.
 
 ### Example
 ```java
@@ -17,18 +17,17 @@ RandomGen<Rand ObjectClass> randomGen = new RandomGen.Builder(RandomGen.Instance
 	.build();
 ```
 
-
+Usage:
 ```
 > randomGen.generate();
-ObjectClass(type -> EnumType.ENUM_VALUE_1)
+ObjectClass { type: EnumType.ENUM_VALUE_1 }
 
 > randomGen.generate();
-ObjectClass(type -> EnumType.ENUM_VALUE_3)
+ObjectClass { type: EnumType.ENUM_VALUE_3 }
 
 > randomGen.generate();
-ObjectClass(type -> EnumType.ENUM_VALUE_2)
+ObjectClass { type: EnumType.ENUM_VALUE_2 }
 ```
-
 
 ***
 
