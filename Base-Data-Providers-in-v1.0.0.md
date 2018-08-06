@@ -2,16 +2,14 @@ _RandomGen_ comes with some Data Providers baked in. Below is a comprehensive li
 
 ## Data Providers
 
-```
-returning(ENUM_VALUE)
-```
+**`.returning(ENUM_VALUE)`**
 
 Returns a valid enum value at random. `ENUM_VALUE` can be any of the values of the desired enum to be used. The actual value chosen does not matter and will not affect the returned values.
 
 ### Example
 ```java
 
-RandomGen<Rand ObjectClass> randomGen = new RandomGen.Builder(RandomGen.InstanceProvider { ObjectClass() })
+RandomGen<ObjectClass> randomGen = new RandomGen.Builder(RandomGen.InstanceProvider { ObjectClass() })
 	.withField("type")
 	.returning(EnumType.ENUM_VALUE_1)
 	.build();
@@ -31,17 +29,34 @@ ObjectClass { type: EnumType.ENUM_VALUE_2 }
 
 ***
 
-```
-returning(List<ANY_VALUE>)
-```
+**`.returning(List<ANY_VALUE>)`**
 
 Returns a random value out of the provided list. `ANY_VALUE` can be a value of any type.
 
+### Example
+```java
+
+RandomGen<ObjectClass> randomGen = new RandomGen.Builder(RandomGen.InstanceProvider { ObjectClass() })
+	.withField("location")
+	.returning(Arrays.asList("Home", "Away", "Unknown"))
+	.build();
+```
+
+Usage:
+```
+> randomGen.generate();
+ObjectClass { location: "Unknown" }
+
+> randomGen.generate();
+ObjectClass { location: "Home" }
+
+> randomGen.generate();
+ObjectClass { location: "Away" }
+```
+
 ***
 
-```
-returning(DATA_PROVIDER)
-```
+**`.returning(DATA_PROVIDER)`**
 
 ***
 
