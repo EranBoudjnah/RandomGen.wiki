@@ -105,141 +105,95 @@ Job { employee: { name: "Michael" } }
 
 ***
 
-```
-returning(DATA_PROVIDER, INSTANCES_COUNT)
-```
+**`returning(DATA_PROVIDER, INSTANCES_COUNT)`**
 
 ***
 
-```
-returning(DATA_PROVIDER, MIN_INSTANCES_COUNT, MAX_INSTANCES_COUNT)
-```
+**`.returning(DATA_PROVIDER, MIN_INSTANCES_COUNT, MAX_INSTANCES_COUNT)`**
 
 ***
 
-```
-returningBoolean()
-```
+**`.returningBoolean()`**
 
 ***
 
-```
-returningByte()
-```
+**`.returningByte()`**
 
 ***
 
-```
-returningByte()
-```
+**`.returningByte()`**
 
 ***
 
-```
-returningBytes(SIZE)
-```
+**`.returningBytes(SIZE)`**
 
 ***
 
-```
-returningBytes(MIN_SIZE, MAX_SIZE)
-```
+**`.returningBytes(MIN_SIZE, MAX_SIZE)`**
 
 ***
 
-```
-returningDouble()
-```
+**`.returningDouble()`**
 
 ***
 
-```
-returningExplicitly(ANY_VALUE)
-```
+**`.returningExplicitly(ANY_VALUE)`**
 
 Returns the same value every time. `ANY_VALUE` can be a value of any type.
 
 ***
 
-```
-returningFloat()
-```
+**`.returningFloat()`**
 
 ***
 
-```
-returningInteger()
-```
+**`.returningInteger()`**
 
 ***
 
-```
-returningLong()
-```
+**`.returningLong()`**
 
 ***
 
-```
-returning(MIN_DOUBLE, MAX_DOUBLE)
-```
+**`.returning(MIN_DOUBLE, MAX_DOUBLE)`**
 
 ***
 
-```
-returning(MIN_FLOAT, MAX_FLOAT)
-```
+**`.returning(MIN_FLOAT, MAX_FLOAT)`**
 
 ***
 
-```
-returning(MIN_INT, MAX_INT)
-```
+**`.returning(MIN_INT, MAX_INT)`**
 
 ***
 
-```
-returning(MIN_LONG, MAX_LONG)
-```
+**`.returning(MIN_LONG, MAX_LONG)`**
 
 ***
 
-```
-returningSequentialInteger()
-```
+**`.returningSequentialInteger()`**
 
 ***
 
-```
-returningUuid()
-```
+**`.returningUuid()`**
 
 ***
 
-```
-returningRGB(WITH_ALPHA)
-```
+**`.returningRGB(WITH_ALPHA)`**
 
 ***
 
-```
-returningLoremIpsum()
-```
+**`.returningLoremIpsum()`**
 
 ***
 
-```
-returningLoremIpsum(LENGTH)
-```
+**`.returningLoremIpsum(LENGTH)`**
 
 ***
 
-```
-returningLoremIpsum(MIN_LENGTH, MAX_LENGTH)
-```
+**`.returningLoremIpsum(MIN_LENGTH, MAX_LENGTH)`**
 
 ***
 
-```
-returningLoremIpsum(MIN_LENGTH, MAX_LENGTH, PARAGRAPH_DELIMITER)
-```
+**`.returningLoremIpsum(MIN_LENGTH, MAX_LENGTH, PARAGRAPH_DELIMITER)`**
 
